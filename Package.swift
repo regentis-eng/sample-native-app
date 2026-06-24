@@ -12,7 +12,7 @@ let package = Package(
         .target(
             name: "sample-native-app",
             path: "sample-native-app",
-            exclude: ["Assets.xcassets"]
+            exclude: ["Assets.xcassets", "sample_native_appApp.swift"]
         )
     ]
 )
